@@ -69,3 +69,158 @@ document.getElementById("iifebtn")
     })();
 });
 
+//mouse events
+let mousebutton=document.getElementById("mousebtn");
+mousebutton.addEventListener("click",function(){
+    document.getElementById("eventoutput").innerText=
+    "mouse click event occured!";
+});
+mousebutton.addEventListener("mouseover",function(){
+    mousebutton.style.backgroundColor="purple";
+});
+mousebutton.addEventListener("mouseout",function(){
+    mousebutton.style.backgroundColor="#80609A";
+});
+//keyboard events
+document.getElementById("searchinput").addEventListener("keyup",function(event){
+    document.getElementById("keyoutput").innerText=
+    "you pressed: "+ event.key;
+});
+
+//form events
+document.getElementById("demoform").addEventListener("submit",function(event){
+    event.preventDefault();
+    let name=document.getElementById("studentname").value;
+    document.getElementById("eventoutput").innerText=
+    "form submitted successfully ! welcome " + name;
+});
+
+//1.inline event
+function inlineEvent(){
+    document.getElementById("triggerOutput").innerText=
+    "inline event executed successfully!:";
+}
+//2.dom property event
+document.getElementById("domBtn").onclick=function(){
+    document.getElementById("triggerOutput").innerText=
+    "DOM property event executed";
+
+};
+// 3. Add Event Listener
+function listenerMessage() {
+    document.getElementById("triggerOutput").innerText =
+        "Event listener added successfully!";
+}
+document.getElementById("addListenerBtn")
+.addEventListener("click", listenerMessage);
+
+// 4. Remove Event Listener
+document.getElementById("removeListenerBtn")
+.addEventListener("click", function() {
+    document.getElementById("addListenerBtn")
+    .removeEventListener("click", listenerMessage);
+
+    document.getElementById("triggerOutput").innerText =
+        "Event listener removed!";
+});
+
+// 5. Programmatic Event Trigger
+document.getElementById("triggerBtn")
+.addEventListener("click", function() {
+    document.getElementById("addListenerBtn").click();
+});
+
+// 6. Custom Event
+document.getElementById("customBtn")
+.addEventListener("click", function() {
+    let customEvent = new CustomEvent("canteenEvent");
+
+    document.dispatchEvent(customEvent);
+});
+
+document.addEventListener("canteenEvent", function() {
+    document.getElementById("triggerOutput").innerText =
+        "Custom event generated successfully!";
+});
+
+//1.alert box
+document.getElementById("alertBtn").addEventListener("click",function()
+{alert("welcome to campus canteen !");
+});
+
+// 2. Confirm Box
+document.getElementById("confirmBtn")
+.addEventListener("click", function() {
+
+    let answer = confirm("Do you want to place your order?");
+
+    if (answer) {
+        alert("Your order is confirmed!");
+    } else {
+        alert("Order cancelled!");
+    }
+});
+//prompt box
+document.getElementById("promptBtn")
+.addEventListener("click", function() {
+
+    let name = prompt("Please enter your name:");
+
+    if (name !== null && name.trim() !== "") {
+        document.getElementById("popupOutput").innerText =
+            "Welcome to Campus Canteen, " + name + "!";
+    } else {
+        document.getElementById("popupOutput").innerText =
+            "Please enter a valid name.";
+    }
+});
+
+
+// Shopping Cart
+let cart = [];
+
+function addToCart(name, price) {
+
+    let item = cart.find(food => food.name === name);
+
+    if (item) {
+        item.quantity++;
+    } else {
+        cart.push({
+            name: name,
+            price: price,
+            quantity: 1
+        });
+    }
+
+    displayCart();
+}
+
+
+// Display Cart
+function displayCart() {
+
+    let cartHTML = "";
+    let total = 0;
+
+    cart.forEach(function(item) {
+
+        let subtotal = item.price * item.quantity;
+        total += subtotal;
+
+        cartHTML += `
+            <div>
+                <p>${item.name}</p>
+                <p>Price: ₹${item.price}</p>
+                <p>Quantity: ${item.quantity}</p>
+                <p>Subtotal: ₹${subtotal}</p>
+            </div>
+        `;
+    });
+
+    document.getElementById("cart").innerHTML =
+        cartHTML || "Your cart is empty.";
+
+    document.getElementById("bill").innerText =
+        "Total: ₹" + total;
+}

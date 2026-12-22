@@ -61,16 +61,28 @@
                   <p id="eventoutput"></p>
                 </section>    
                
-                <section id="triggers">
-                   <h2>4. JavaScript Event Triggers</h2>
+            <section id="triggers">
+                <h2>4. JavaScript Event Triggers</h2>
+                <h3>1. Inline Event</h3>
+                <button onclick="inlineEvent()">Inline Event</button>
 
-                   <button id="triggerBtn">Trigger Event</button>
-                   <button id="autoAddBtn">Auto Add to Cart</button>
-                   <button id="removeBtn">Remove Event Listener</button>
-                   <button id="customEventBtn">Generate Custom Event</button>
+                <h3>2. DOM Property Event</h3>
+                <button id="domBtn">DOM Property Event</button>
 
-                   <p id="triggeroutput"></p> 
-                </section>
+                 <h3>3. Add Event Listener</h3>
+                <button id="addListenerBtn">Add Event Listener</button>
+
+                 <h3>4. Remove Event Listener</h3>
+                 <button id="removeListenerBtn">Remove Event Listener</button>
+
+                <h3>5. Programmatic Event</h3>
+                <button id="triggerBtn">Trigger Event</button>
+
+                <h3>6. Custom Event</h3>
+                <button id="customBtn">Generate Custom Event</button>
+
+               <p id="triggerOutput"></p>
+            </section>
                 <section id="popups">
                     <h2>5. JavaScript Popup Boxes</h2>
 
@@ -80,18 +92,59 @@
 
                     <p id="popupOutput"></p>
                 </section>
-                <section id="menu">
+                <section id="foodmenu">
                       <h2>6. Food Menu & Shopping Cart</h2>
+                      <h3>Our food menu</h3>
+                      <div class="food-container">
+                        <div class="food-card">
+                            <h3>Veg fried rice</h3>
+                            <p>Price:₹80</p>
+                            <button onclick="addToCart('Veg fried rice',80)">
+                                Add to cart
+                            </button>
+                        </div>
+                         <div class="food-card">
+                            <h3>Chicken Biryani</h3>
+                             <p>Price: ₹150</p>
+                            <button onclick="addToCart('Chicken Biryani', 150)">
+                            Add to Cart
+                            </button>
+                         </div>
+                        <div class="food-card">
+                            <h3>Masala Dosa</h3>
+                            <p>Price: ₹60</p>
+                            <button onclick="addToCart('Masala Dosa', 60)">
+                             Add to Cart
+                            </button>
+                        </div>
 
-                      <div id="foodMenu" class="food-container"></div>
+                    <div class="food-card">
+                       <h3>Sandwich</h3>
+                       <p>Price: ₹50</p>
+                        <button onclick="addToCart('Sandwich', 50)">
+                        Add to Cart
+                        </button>
+                    </div>
 
-                       <h2>Shopping Cart</h2>
+                    <div class="food-card">
+                        <h3>Fresh Juice</h3>
+                        <p>Price: ₹40</p>
+                        <button onclick="addToCart('Fresh Juice', 40)">
+                        Add to Cart
+                        </button>
+                    </div>
 
-                       <div id="cart"></div>
+                </div>
 
-                        <h3 id="bill">Total: ₹0</h3>
+                 <h3>Shopping Cart</h3>
+                 <div id="cart">
+                  <p>Your cart is empty.</p>
+                </div>
 
-                         <button id="orderBtn">Place Order</button>
+                <h3 id="bill">Total: ₹0</h3>
+                </section>
+                      </div>
+                      
                 </section>
 
             </main>
