@@ -235,3 +235,11 @@ if (typingElement && typeof Typewriter !== "undefined") {
         .typeString("Enjoy Fresh and Tasty Food!").pauseFor(1500).deleteAll()
         .typeString("Welcome to Campus Canteen!") .pauseFor(1500) .start();
 }
+//aos animation
+if(typeof AOS!=="underfined"){
+    AOS.init({
+        duration:1000,
+        delay:200,
+        once:true
+    });
+}
