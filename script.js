@@ -176,7 +176,7 @@ document.getElementById("promptBtn")
 });
 
 
-// Shopping Cart
+//shopping cart
 let cart = [];
 
 function addToCart(name, price) {
@@ -192,12 +192,11 @@ function addToCart(name, price) {
             quantity: 1
         });
     }
-
     displayCart();
 }
 
 
-// Display Cart
+// display cart
 function displayCart() {
 
     let cartHTML = "";
@@ -217,10 +216,22 @@ function displayCart() {
             </div>
         `;
     });
-
     document.getElementById("cart").innerHTML =
         cartHTML || "Your cart is empty.";
 
     document.getElementById("bill").innerText =
         "Total: ₹" + total;
+}
+//typewriter animation
+
+const typingElement = document.getElementById("canteentyping");
+if (typingElement && typeof Typewriter !== "undefined") {
+    const typewriter = new Typewriter(typingElement, {
+        loop: true,
+        delay: 70
+    });
+    typewriter
+        .typeString("Order Your Favourite Food!").pauseFor(1500).deleteAll()
+        .typeString("Enjoy Fresh and Tasty Food!").pauseFor(1500).deleteAll()
+        .typeString("Welcome to Campus Canteen!") .pauseFor(1500) .start();
 }

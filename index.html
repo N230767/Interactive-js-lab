@@ -2,11 +2,11 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8">
-        <meta name="viewpoert" content="width=divice-width,intial-scale=1.0">
+        <meta name="viewport" content="width=divice-width,intial-scale=1.0">
         <title>Campus canteen ordering system</title>
         <link rel="stylesheet" href="style.css">
         <script src="script.js" defer></script>
-
+        <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
     </head>
     <body>
         <header>
@@ -23,10 +23,17 @@
             <a href="#menu">Food Menu & Cart</a>
             </nav>
         <main>
-            <section id="home">
-                <h2>Welcome to campus Canteen</h2>
-                <p>order your favorite food easily</p>
-                </section>
+           <section id="home">
+            
+            <div class="animation">
+                <h1>WELCOME TO CAMPUS CANTEEN</h1>
+                <h2 id="canteentyping"></h2>
+                <p>Order your favorite food easily</p>
+                <p>Fresh Food, Happy Campus!</p>
+
+            </div>
+
+            </section>
             <section id="variables">
                 <h2>1.javascript variables & scope</h2>
                 <p>demonstration of var,let, const and different scopes.</p>
@@ -153,5 +160,6 @@
                     Campus canteen 
                 </p>
             </footer>
+            <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
     </body>
 </html>

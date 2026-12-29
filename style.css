@@ -1,41 +1,31 @@
-
-/* Basic Settings */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
 html {
     scroll-behavior: smooth;
 }
-
 body {
     font-family: Arial, sans-serif;
     background-color: #F6F1FA;
     color: #382747;
 }
-
-/* Header */
 header {
     background-color: #684783;
     color: white;
     text-align: center;
     padding: 35px 15px;
 }
-
 header h1 {
     font-size: 30px;
     margin-bottom: 10px;
 }
-
-/* Navigation */
 nav {
     background-color: #382747;
     padding: 15px;
     text-align: center;
 }
-
 nav a {
     color: white;
     text-decoration: none;
@@ -43,12 +33,9 @@ nav a {
     font-size: 14px;
     display: inline-block;
 }
-
 nav a:hover {
     color: #D8C5E8;
 }
-
-/* Sections */
 section {
     background-color: white;
     width: 90%;
@@ -58,18 +45,14 @@ section {
     border-radius: 12px;
     border-left: 5px solid #A987C1;
 }
-
 section h2 {
     color: #684783;
     margin-bottom: 15px;
 }
-
 section p {
     line-height: 1.6;
     margin-bottom: 12px;
 }
-
-/* Buttons */
 button {
     background-color: #80609A;
     color: white;
@@ -83,8 +66,6 @@ button {
 button:hover {
     background-color: #382747;
 }
-
-/* Input Fields */
 input {
     padding: 11px;
     margin: 8px;
@@ -92,18 +73,14 @@ input {
     border-radius: 6px;
     outline: none;
 }
-
 input:focus {
     border: 2px solid #80609A;
 }
-
-/* Food Menu */
 .food-container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
     gap: 18px;
 }
-
 .food-card {
     background-color: #F6F1FA;
     padding: 20px;
@@ -111,28 +88,21 @@ input:focus {
     border: 1px solid #D8C5E8;
     border-radius: 10px;
 }
-
 .food-card h3 {
     color: #684783;
     margin: 12px 0;
 }
-
-/* Shopping Cart */
 #cart {
     margin: 15px 0;
 }
-
 #cart div {
     padding: 12px;
     border-bottom: 1px solid #D8C5E8;
 }
-
 #bill {
     color: #684783;
     margin: 15px 0;
 }
-
-/* Footer */
 footer {
     background-color: #382747;
     color: white;
@@ -141,7 +111,7 @@ footer {
     margin-top: 30px;
 }
 
-/* Mobile Screen */
+
 @media (max-width: 600px) {
     nav a {
         display: block;
@@ -152,4 +122,19 @@ footer {
         width: 94%;
         padding: 18px;
     }
+}
+.animation{
+    text-align:center;
+    padding:35px 15px;
+    background:#eaf5ff;
+    border-radius:12px;
+    margin:20px 0;
+    
+}
+.animation h1{
+    color:#173b65;
+}
+.animation h2{
+    color:#e67eff;
+    min-height:35px;
 }
