@@ -243,3 +243,13 @@ if(typeof AOS!=="underfined"){
         once:true
     });
 }
+//vanilla tilt animation
+if(typeof VanillaTilt !=="undefined"){
+    VanillaTilt.init(
+        document.querySelectorAll(".food-card"),{
+            max:15,
+            speed:400,glare:true,"max-glare":0.3
+        }
+    );
+
+}

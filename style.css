@@ -77,16 +77,19 @@ input:focus {
     border: 2px solid #80609A;
 }
 .food-container {
-    display: grid;
+    display: flex;
+    flex-wrap:wrap;
+    justify-content:center;
     grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-    gap: 18px;
+    gap: 25px;
 }
 .food-card {
     background-color: #F6F1FA;
-    padding: 20px;
+    padding: 25px;
+    width:200px;
     text-align: center;
     border: 1px solid #D8C5E8;
-    border-radius: 10px;
+    border-radius: 15px;
 }
 .food-card h3 {
     color: #684783;
